@@ -1,5 +1,15 @@
 # @moonshot-ai/server
 
+## 0.2.5
+
+### Patch Changes
+
+- [#1621](https://github.com/MoonshotAI/kimi-code/pull/1621) [`09c0534`](https://github.com/MoonshotAI/kimi-code/commit/09c05346a873a63dcbecf97cdfebb73b30815372) Thanks [@chengluyu](https://github.com/chengluyu)! - Stabilize server approval end-to-end test cleanup after daemon shutdown.
+
+- Updated dependencies [[`ceb158d`](https://github.com/MoonshotAI/kimi-code/commit/ceb158dc54586f254819edbc83c27e21dca1ecf6)]:
+  - @moonshot-ai/protocol@0.4.0
+  - @moonshot-ai/agent-core@0.15.4
+
 ## 0.2.4
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @moonshot-ai/agent-core
 
+## 0.15.4
+
+### Patch Changes
+
+- Updated dependencies [[`ceb158d`](https://github.com/MoonshotAI/kimi-code/commit/ceb158dc54586f254819edbc83c27e21dca1ecf6)]:
+  - @moonshot-ai/protocol@0.4.0
+
 ## 0.15.3
 
 ### Patch Changes
